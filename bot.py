@@ -1,7 +1,7 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, ContextTypes
 
-TOKEN = "SEU_TOKEN_AQUI"
+TOKEN = "8621589584:AAGy0hk35HERULlCetaklOLjpNzCsvcPqBA"
 
 # MENU PRINCIPAL
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -40,7 +40,7 @@ async def button(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     elif query.data == "suporte":
         await query.edit_message_text(
-            "💬 Fale comigo:\n@SEU_USER"
+            "💬 Fale comigo:\n@lwofc01"
         )
 
 app = ApplicationBuilder().token(TOKEN).build()
